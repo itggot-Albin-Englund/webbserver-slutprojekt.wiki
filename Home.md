@@ -1,12 +1,12 @@
 ## 2018-03-05
 
 ### Vad har jag gjort?
-inget
+Idag har jag påbörjat projektet. Jag har bestämt mig för att göra en webbaserad telefonkatalog där man registrerar sig och kan logga in och se alla andra användare. Där kan man sedan favorisera vissa för att få de i en egen lista. Tanken är alltså att man ska kunna spara favoriter för att senare kunna ringa de med det numret de registrerat sig med.
 
 ### Vad va svårt/ vad hade jag problem med?
-allt
+Inget va jättesvårt idag men jag hade lite problem med att komma på vad jag skulle göra och hur många till många relationen skulle se ut i databasen. 
 
 ### Vad ska jag göra nästa gång?
-inget
+Nästa gång ska jag börja programmera och få in login och register funktionerna
 
 ## 2018-03-14
