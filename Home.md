@@ -25,9 +25,10 @@ Nästa gång ska jag börja programmera och få in login och register funktioner
 ## 2018-03-22
 
 ### Vad har jag gjort?
-
+Idag har jag börjat koda och fått login och register att fungera. Jag har även påbörjat huvudsidan som ska innehålla alla andras användares kontaktuppgifter.
 
 ### Vad va svårt/ vad hade jag problem med?
-
+Det svåra var att få allt att fungera för detta projektet. Jag använde lite delar från tidigare projekt och att få alla de att stämma överens med varandra tog lite tid.
 
 ### Vad ska jag göra nästa gång?
+Nästa gång ska jag få till kontakt listan med alla användare och förhoppningsvis påbörja favorit funktionen.
