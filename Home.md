@@ -1,3 +1,15 @@
+[comment]: <> (
+## 2018-03-22
+
+### Vad har jag gjort?
+
+
+### Vad va svårt/ vad hade jag problem med?
+
+
+### Vad ska jag göra nästa gång?)
+
+
 ## 2018-03-05
 
 ### Vad har jag gjort?
@@ -9,4 +21,12 @@ Inget va jättesvårt idag men jag hade lite problem med att komma på vad jag s
 ### Vad ska jag göra nästa gång?
 Nästa gång ska jag börja programmera och få in login och register funktionerna
 
-## 2018-03-14
+## 2018-03-22
+
+### Vad har jag gjort?
+
+
+### Vad va svårt/ vad hade jag problem med?
+
+
+### Vad ska jag göra nästa gång?
