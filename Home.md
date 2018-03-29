@@ -32,3 +32,15 @@ Det svåra var att få allt att fungera för detta projektet. Jag använde lite 
 
 ### Vad ska jag göra nästa gång?
 Nästa gång ska jag få till kontaktlistan med alla användare och förhoppningsvis påbörja favorit funktionen.
+
+
+## 2018-03-29
+
+### Vad har jag gjort?
+Idag har jag inte hunnit med något av det jag hade tänkt göra idag. Istället satt jag med projektbeskrivningen hela lektionen idag. Jag hade bara gjort idébeskrivning och ER-diagram så behövde komplettera med vyer, sekvensdiagram och beskrivning av filstrukturen.
+
+### Vad va svårt/ vad hade jag problem med?
+Inget var riktigt svårt men det tog extremt lång tid framförallt sekvensdiagram och beskrivning av filstrukturen.
+
+### Vad ska jag göra nästa gång?
+Nästa gång ska jag fortsätta där jag slutade förra lektionen dvs. skapa kontaktlistan med alla användare samt favorit funktionen.
