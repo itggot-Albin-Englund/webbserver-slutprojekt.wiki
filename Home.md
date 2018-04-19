@@ -54,5 +54,5 @@ Idag har jag fixat funktionen som loopar igenom databasens alla användare och s
 ### Vad va svårt/ vad hade jag problem med?
 Jag hade blandat slim och erb vilket skapade problem med CSSen som var länkad i layout men eftersom layout var erb och sidan jag ville ha CSSen på var slim fungerade inte CSSen. Jag löste det genom att skiva om slim filen till erb.
 
-### Vad ska jag göra nästa gång?)
+### Vad ska jag göra nästa gång?
 Nästa gång ska jag skapa favorit sidan vilket förhoppningsvis kommer gå lätt eftersom den är lik sidan jag gjorde idag. Jag ska också påbörja favoriserings-funktionen vilket förmodligen kommer bli svårare men jag hoppas komma en bit i alla fall.
