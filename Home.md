@@ -7,7 +7,7 @@
 ### Vad va svårt/ vad hade jag problem med?
 
 
-### Vad ska jag göra nästa gång?)
+### Vad ska jag göra nästa gång?
 -->
 
 
@@ -56,3 +56,15 @@ Jag hade blandat slim och erb vilket skapade problem med CSSen som var länkad i
 
 ### Vad ska jag göra nästa gång?
 Nästa gång ska jag skapa favorit sidan vilket förhoppningsvis kommer gå lätt eftersom den är lik sidan jag gjorde idag. Jag ska också påbörja favoriserings-funktionen vilket förmodligen kommer bli svårare men jag hoppas komma en bit i alla fall.
+
+
+## 2018-04-19
+
+### Vad har jag gjort?
+Idag har jag gjort sidan som visar favoriterna samt påbörjat funktionen för att lägga till favoriter från alla kontakter.
+
+### Vad va svårt/ vad hade jag problem med?
+Favoritsidan var lite mer komplicerad än jag trodde för att den utseendemässigt blir väldigt lik "alla kontakter"-sidan men man behövde jobba mer med databasera i bakgrunden.
+
+### Vad ska jag göra nästa gång?
+Nästa gång ska jag fortsätta med lägga till favorit funktionen samt skapa en tabort-favorit funktion. Jag hoppas hinna bli klar nästa lektion så att jag kan finslipa och styla med css på sista lektionen
