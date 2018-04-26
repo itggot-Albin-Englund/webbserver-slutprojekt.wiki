@@ -68,3 +68,15 @@ Favoritsidan var lite mer komplicerad än jag trodde för att den utseendemässi
 
 ### Vad ska jag göra nästa gång?
 Nästa gång ska jag fortsätta med lägga till favorit funktionen samt skapa en tabort-favorit funktion. Jag hoppas hinna bli klar nästa lektion så att jag kan finslipa och styla med css på sista lektionen
+
+
+## 2018-04-26
+
+### Vad har jag gjort?
+Idag har jag gjort så man kan lägga till och ta bort favoriter från sidan med alla kontakter/favoritsidan. Största delen av sidan är alltså klar.
+
+### Vad va svårt/ vad hade jag problem med?
+Det var lite svårt med formulär och jag hade ett antal små fel där jag missat något litet tecken men som tar lång tid att hitta.
+
+### Vad ska jag göra nästa gång?
+Nästa gång ska jag fixa med css för sidan ser riktigt skräpig ut just nu. Jag ska också kolla på injected sql och se om det r något annat jag missat samt kontrollera buggar.
