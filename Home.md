@@ -79,4 +79,4 @@ Idag har jag gjort så man kan lägga till och ta bort favoriter från sidan med
 Det var lite svårt med formulär och jag hade ett antal små fel där jag missat något litet tecken men som tar lång tid att hitta.
 
 ### Vad ska jag göra nästa gång?
-Nästa gång ska jag fixa med css för sidan ser riktigt skräpig ut just nu. Jag ska också kolla på injected sql och se om det r något annat jag missat samt kontrollera buggar.
+Nästa gång ska jag fixa med css för sidan ser riktigt skräpig ut just nu. Jag ska också kolla på injected sql och se om det är något annat jag missat samt kontrollera buggar.
