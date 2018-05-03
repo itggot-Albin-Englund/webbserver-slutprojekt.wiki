@@ -79,4 +79,13 @@ Idag har jag gjort så man kan lägga till och ta bort favoriter från sidan med
 Det var lite svårt med formulär och jag hade ett antal små fel där jag missat något litet tecken men som tar lång tid att hitta.
 
 ### Vad ska jag göra nästa gång?
-Nästa gång ska jag fixa med css för sidan ser riktigt skräpig ut just nu. Jag ska också kolla på injected sql och se om det är något annat jag missat samt kontrollera buggar.
+Nästa gång ska jag fixa med css för sidan ser riktigt skräpig ut just nu. Jag ska också kolla på injected sql och se om det är något annat jag missat samt leta buggar.
+
+
+## 2018-05-03
+
+### Vad har jag gjort?
+Jag har fixat css och fått lite struktur på sidan. Jag började också med att konvertera alla databas förfrågningar till module men hann bara börja.
+
+### Vad va svårt/ vad hade jag problem med?
+Module tog ett tag att förstå, och sen när jag insåg att jag inte hann mer och hoppade tillbaka några steg fungerade inte sidan. Var en parentes för mycket på ett ställe som sabbade allt.
